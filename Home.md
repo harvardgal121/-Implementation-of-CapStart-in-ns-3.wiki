@@ -1,0 +1,25 @@
+## Implementation of CapStart in ns-3
+
+### Overview Of Capstart
+
+Cap Start TCP is adaptive Slow Start scheme that consistently achieves fast TCP file transfer times regardless of high speed network scenario. The main component of CapStart is the estimation of the network capacity, and then tuning the transport protocol to deliver fast transfer times. It is essentially a  mechanism that allows selection of an appropriate slow start variant based on the network scenario (path capacity).
+
+[CapStart - An Adaptive TCP Slow Start for High Speed Networks](http://nrlweb.cs.ucla.edu/publication/download/493/CavendishInternet09.pdf)
+
+***
+
+### WEEKLY PROGRESS
+
+**WEEK 1**
+
+* Studied the research paper of CapStart, and documented an analysis of the paper.
+* Met the instructor to discuss the paper and resolve queries.
+
+The link for the CapStart Analysis performed : [CapStart Analysis](https://docs.google.com/document/d/12ehWbV-C51RG0ekZ6cB35B9czmE9MsJ4904U8Kw46vA/edit?usp=sharing)
+
+**WEEK 2**
+* On the advice of the instructor, looked through other related research papers which emphasize on the mechanism used for Path Capacity Estimation.
+* [CapProbe: A Simple and Accurate Capacity Estimation Technique](http://netlab.cs.ucla.edu/wiki/files/rohit2004sigcomm.pdf)
+* [TCP Probe: A TCP with built-in Path Capacity Estimation](http://wons09.cs.ucla.edu/publication/download/341/tcpprobe_gi_2005.pdf)
+* Understood the exact algorithm being used to calculate the path capacity.
+* Identified major doubts with regard to implementation of the algorithm being used to estimate Path Capacity.
