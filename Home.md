@@ -23,3 +23,13 @@ The link for the CapStart Analysis performed : [CapStart Analysis](https://docs.
 * [TCP Probe: A TCP with built-in Path Capacity Estimation](http://wons09.cs.ucla.edu/publication/download/341/tcpprobe_gi_2005.pdf)
 * Understood the exact algorithm being used to calculate the path capacity.
 * Identified major doubts with regard to implementation of the algorithm being used to estimate Path Capacity.
+* Link for the doubts identified after discussion with the instructor - [Major Doubts](https://drive.google.com/open?id=1cjUIkvgxsVWhzBgNTPXA-rswgwTQrXpPb3fTbdbWz-M)
+
+**WEEK 3**
+* Re-read the paper to gain deeper insight into the algorithm used.
+* [Pseudo code for path capacity estimation](https://drive.google.com/open?id=1iJOKiUrddxXHk88ARZSsEtKjX2YVKev38sFoKfc7xAE) 
+* No progress made with question of finding the terminating condition of the algorithm.
+* However some doubts have been rectified on reading the CapStart paper and TCP Probe paper.
+
+**WEEK 4**
+
