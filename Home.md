@@ -32,4 +32,19 @@ The link for the CapStart Analysis performed : [CapStart Analysis](https://docs.
 * However some doubts have been rectified on reading the CapStart paper and TCP Probe paper.
 
 **WEEK 4**
+* All qualms regarding mechanism followed for paper implementation was finalized this week.
+  
+**WEEK 5**
+* Began meeting Bhanu for further assistance 
+* Started looking into ns3 code specifically congestionops and socket-base.
+* Trivial doubts regarding ns3 were discussed with bhanu.
+* Major concern in this week was the implementation of the packet pair technique in ns3- how to go about it.
+* Conclusion - PktsAcked was the function to be modified to incorporate packet pair technique.
+* Gained approval from Bhanu regarding the direction we were following regarding the above mentioned issue.
 
+**WEEK 6**
+* Starting writing code in ns3
+* The written was checked by Ankit and major implementation blunders were identified.
+* An alternate method for the packet pair implementation was discussed.
+* Modified code has been written and pushed into git as the first commit
+* Limited Slow Start was also taken and incorporated into ours and the entire code was again pushed into github.
