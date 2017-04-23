@@ -35,16 +35,23 @@ The link for the CapStart Analysis performed : [CapStart Analysis](https://docs.
 * All qualms regarding mechanism followed for paper implementation was finalized this week.
   
 **WEEK 5**
-* Began meeting Bhanu for further assistance 
-* Started looking into ns3 code specifically congestionops and socket-base.
-* Trivial doubts regarding ns3 were discussed with bhanu.
-* Major concern in this week was the implementation of the packet pair technique in ns3- how to go about it.
-* Conclusion - PktsAcked was the function to be modified to incorporate packet pair technique.
-* Gained approval from Bhanu regarding the direction we were following regarding the above mentioned issue.
+* Visited our mentor - Bhanu Priya for further assistance with regard to implementation details in ns-3.
+* Started looking into ns3 code specifically tcp-congestion-ops.cc, tcp-congestion-ops.h, and tcp-socket-base.
+* Trivial doubts regarding ns3 were discussed with our mentor.
+* The major concern in this week was the implementation of the packet pair technique in ns3 and how to go about it.
+* Conclusion - PktsAcked() (a function invoked each time an ACK is received by the sender) was the function to be modified to incorporate packet pair technique.
+* Gained approval from our mentor regarding the direction we were following regarding the above mentioned issue.
 
 **WEEK 6**
-* Starting writing code in ns3
+* Starting writing code in ns-3
 * The written was checked by Ankit and major implementation blunders were identified.
 * An alternate method for the packet pair implementation was discussed.
-* Modified code has been written and pushed into git as the first commit
-* Limited Slow Start was also taken and incorporated into ours and the entire code was again pushed into github.
+* The code was modified to rectify the logical errors in the code.
+
+**WEEK 7**
+* Code for CapStart was successfully built.
+* Generated gnuplots plots for two example programs - fifth.cc and tcp-variants-comparison.cc
+* The topology of fifth.cc is a single point to point link. According to CapStart, this would be classified as a Path Exapnsion scenario, and the results must be the same as TCP New Reno's Slow Start.
+![fifth.cc gnuplot](https://drive.google.com/open?id=0B-USWmGDh9GUd1pkY2hEcjU3S0U)
+*When CapStart was run on the default configuration of tcp-variants-comparison.cc, the results we obtained were that of Limited Slow Start, indicating it was a Path Capacity Reduction scenario.
+![tacp-variants-comparison.cc gnuplot](https://drive.google.com/open?id=0B-USWmGDh9GUbW5VR3REY2ZocG8)
