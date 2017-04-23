@@ -53,6 +53,6 @@ The link for the CapStart Analysis performed : [CapStart Analysis](https://docs.
 * Generated gnuplots plots for two example programs - fifth.cc and tcp-variants-comparison.cc
 * The topology of fifth.cc is a single point to point link. According to CapStart, this would be classified as a Path Exapnsion scenario, and the results must be the same as TCP New Reno's Slow Start.
 [graph for fifth.cc](https://drive.google.com/open?id=0B-USWmGDh9GUd1pkY2hEcjU3S0U)
-*When CapStart was run on the default configuration of tcp-variants-comparison.cc, the results we obtained were that of Limited Slow Start, indicating it was a Path Capacity Reduction scenario.
+* When CapStart was run on the default configuration of tcp-variants-comparison.cc, the results we obtained were that of Limited Slow Start, indicating it was a Path Capacity Reduction scenario.
 [graph for tcp-variants-comparison.cc](https://drive.google.com/open?id=0B-USWmGDh9GUbW5VR3REY2ZocG8)
 
