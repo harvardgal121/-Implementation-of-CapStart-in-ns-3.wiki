@@ -36,9 +36,9 @@ The link for the CapStart Analysis performed : [CapStart Analysis](https://docs.
   
 **WEEK 5**
 * Visited our mentor - Bhanu Priya for further assistance with regard to implementation details in ns-3.
-* Started looking into ns3 code specifically tcp-congestion-ops.cc, tcp-congestion-ops.h, and tcp-socket-base.
-* Trivial doubts regarding ns3 were discussed with our mentor.
-* The major concern in this week was the implementation of the packet pair technique in ns3 and how to go about it.
+* Started looking into ns-3 code specifically tcp-congestion-ops.cc, tcp-congestion-ops.h, and tcp-socket-base.
+* Trivial doubts regarding ns-3 were discussed with our mentor.
+* The major concern in this week was the implementation of the packet pair technique in ns-3 and how to go about it.
 * Conclusion - PktsAcked() (a function invoked each time an ACK is received by the sender) was the function to be modified to incorporate packet pair technique.
 * Gained approval from our mentor regarding the direction we were following regarding the above mentioned issue.
 
